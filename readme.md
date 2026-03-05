@@ -9,12 +9,13 @@ A local **RAG** mini project that:
 
 Note : vLLM is GPU-Focused;This project used **Ollama** so it runs on **Windows without GPU**
 
-##Architecture
+**##Architecture**
 ![alt text](image-1.png)
 
-##Sample output:
+**##Sample output:**
 ![alt text](image-2.png)
-##Next Improvements:
+**##Next Improvements:**
+
 --Health checks +retry per backend
 --streaming response from Ollama
 --chunking with overlap + metadata citations
