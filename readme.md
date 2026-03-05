@@ -16,11 +16,11 @@ Note : vLLM is GPU-Focused;This project used **Ollama** so it runs on **Windows 
 ![alt text](image-2.png)
 **##Next Improvements:**
 
---Health checks +retry per backend
---streaming response from Ollama
---chunking with overlap + metadata citations
---reranking top-k with cross-encoder
---caching embeddings and/or responses
---docker-compose for reproducible setup
+- Health checks +retry per backend
+- streaming response from Ollama
+- chunking with overlap + metadata citations
+- reranking top-k with cross-encoder
+- caching embeddings and/or responses
+- docker-compose for reproducible setup
 
 
